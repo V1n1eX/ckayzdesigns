@@ -77,6 +77,8 @@ em { font-family: Georgia, serif; font-weight: 400; }
 .contact h2 { margin: .8rem 0 3rem; }
 .contact-link { display: flex; align-items: center; gap: .6rem; }
 .contact-link svg, .social-link svg { width: 1.1em; height: 1.1em; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.contact-link .whatsapp-icon, .social-link .whatsapp-icon { fill: #25d366; stroke: none; }
+.contact-link .whatsapp-icon path, .social-link .whatsapp-icon path { fill: #fff; }
 .contact-email { max-width: 100%; width: max-content; padding-bottom: .3rem; border-bottom: 2px solid var(--ink); font-size: clamp(1rem, 2vw, 1.8rem); font-weight: 700; }
 .contact-email span { margin-left: 2rem; }
 .contact-whatsapp { width: max-content; max-width: 100%; margin-top: 1.15rem; padding-bottom: .25rem; border-bottom: 1px solid var(--ink); font-size: clamp(.82rem, 1.3vw, 1rem); font-weight: 700; }
